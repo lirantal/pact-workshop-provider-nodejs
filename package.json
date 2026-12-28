@@ -28,7 +28,7 @@
     "@pact-foundation/pact": "^17.1.4",
     "jest": "^30.5.2",
     "wait-on": "^9.5.1",
-    "@changesets/changelog-github": "^1.0.1",
+    "@changesets/changelog-github": "^2.0.0",
     "@changesets/cli": "^3.1.0",
     "markdownlint-cli": "0.50.1"
   },
